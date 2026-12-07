@@ -6,11 +6,11 @@
       "av_v3_else_v4": {
         "A": 1,
         "L": 4,
-        "N": 57
+        "N": 58
       },
       "av_v3_v4_differ": 1,
       "cve_alias": 47,
-      "cvss_v3": 41,
+      "cvss_v3": 42,
       "cvss_v4": 28,
       "cwe_not_in_1400": [],
       "cwe_top": [
@@ -91,6 +91,10 @@
           1
         ],
         [
+          "CWE-15",
+          1
+        ],
+        [
           "CWE-201",
           1
         ],
@@ -129,22 +133,18 @@
         [
           "CWE-349",
           1
-        ],
-        [
-          "CWE-522",
-          1
         ]
       ],
-      "distinct_packages": 49,
-      "fix_link": 48,
+      "distinct_packages": 50,
+      "fix_link": 49,
       "group": {
         "Access Control (CWE-1396)": 7,
         "Encryption (CWE-1402)": 1,
-        "Exposed Resource (CWE-1403)": 1,
+        "Exposed Resource (CWE-1403)": 2,
         "File Handling (CWE-1404)": 4,
         "Improper Input Validation (CWE-1406)": 6,
         "Improper Neutralization (CWE-1407)": 3,
-        "Injection (CWE-1409)": 28,
+        "Injection (CWE-1409)": 29,
         "Insufficient Verification of Data Authenticity (CWE-1411)": 1,
         "Memory Safety (CWE-1399)": 1,
         "No CWE": 3,
@@ -220,50 +220,50 @@
       ],
       "severity": {
         "CRITICAL": 16,
-        "HIGH": 22,
+        "HIGH": 23,
         "LOW": 9,
         "MODERATE": 17
       },
-      "total": 64,
+      "total": 65,
       "v3_A": {
         "H": 15,
         "L": 4,
-        "N": 22
+        "N": 23
       },
       "v3_AC": {
         "H": 9,
-        "L": 32
+        "L": 33
       },
       "v3_AV": {
         "A": 1,
         "L": 4,
-        "N": 36
+        "N": 37
       },
       "v3_C": {
         "H": 29,
-        "L": 7,
+        "L": 8,
         "N": 5
       },
       "v3_I": {
-        "H": 25,
+        "H": 26,
         "L": 9,
         "N": 7
       },
       "v3_PR": {
         "H": 2,
         "L": 15,
-        "N": 24
+        "N": 25
       },
       "v3_S": {
         "C": 15,
-        "U": 26
+        "U": 27
       },
       "v3_UI": {
         "N": 33,
-        "R": 8
+        "R": 9
       },
       "v3_and_v4": 7,
-      "v3_only": 34,
+      "v3_only": 35,
       "v3_vector": [
         [
           "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -444,20 +444,20 @@
         "2023": 7,
         "2024": 8,
         "2025": 17,
-        "2026": 26
+        "2026": 27
       }
     },
     "Go": {
       "av_v3_else_v4": {
         "A": 114,
-        "L": 434,
-        "N": 4420,
+        "L": 438,
+        "N": 4458,
         "P": 15
       },
       "av_v3_v4_differ": 32,
-      "cve_alias": 4556,
-      "cvss_v3": 4233,
-      "cvss_v4": 1337,
+      "cve_alias": 4587,
+      "cvss_v3": 4265,
+      "cvss_v4": 1347,
       "cwe_not_in_1400": [
         [
           "CWE-613",
@@ -471,23 +471,23 @@
       "cwe_top": [
         [
           "CWE-863",
-          389
+          397
         ],
         [
           "CWE-22",
-          379
+          380
         ],
         [
           "CWE-400",
-          281
+          283
         ],
         [
           "CWE-79",
-          267
+          268
         ],
         [
           "CWE-200",
-          266
+          267
         ],
         [
           "CWE-862",
@@ -495,11 +495,11 @@
         ],
         [
           "CWE-20",
-          235
+          236
         ],
         [
           "CWE-770",
-          234
+          236
         ],
         [
           "CWE-284",
@@ -507,7 +507,7 @@
         ],
         [
           "CWE-287",
-          165
+          167
         ],
         [
           "CWE-918",
@@ -523,23 +523,23 @@
         ],
         [
           "CWE-639",
-          107
+          109
         ],
         [
           "CWE-306",
-          94
+          95
         ],
         [
           "CWE-78",
           92
         ],
         [
-          "CWE-89",
-          88
+          "CWE-476",
+          89
         ],
         [
-          "CWE-476",
-          83
+          "CWE-89",
+          88
         ],
         [
           "CWE-295",
@@ -575,48 +575,48 @@
         ],
         [
           "CWE-347",
-          61
+          62
+        ],
+        [
+          "CWE-290",
+          57
         ],
         [
           "CWE-732",
           56
         ],
         [
-          "CWE-290",
-          55
-        ],
-        [
           "CWE-129",
-          51
+          52
         ]
       ],
-      "distinct_packages": 1533,
-      "fix_link": 3389,
+      "distinct_packages": 1538,
+      "fix_link": 3430,
       "group": {
-        "Access Control (CWE-1396)": 1958,
+        "Access Control (CWE-1396)": 1972,
         "Comparison (CWE-1397)": 21,
-        "Component Interaction (CWE-1398)": 42,
-        "Concurrency (CWE-1401)": 96,
-        "Encryption (CWE-1402)": 166,
-        "Exposed Resource (CWE-1403)": 127,
-        "File Handling (CWE-1404)": 464,
+        "Component Interaction (CWE-1398)": 43,
+        "Concurrency (CWE-1401)": 97,
+        "Encryption (CWE-1402)": 167,
+        "Exposed Resource (CWE-1403)": 129,
+        "File Handling (CWE-1404)": 465,
         "Improper Check or Handling of Exceptional Conditions (CWE-1405)": 79,
-        "Improper Input Validation (CWE-1406)": 272,
-        "Improper Neutralization (CWE-1407)": 72,
+        "Improper Input Validation (CWE-1406)": 273,
+        "Improper Neutralization (CWE-1407)": 73,
         "Incorrect Calculation (CWE-1408)": 67,
-        "Injection (CWE-1409)": 618,
-        "Insufficient Control Flow Management (CWE-1410)": 111,
+        "Injection (CWE-1409)": 619,
+        "Insufficient Control Flow Management (CWE-1410)": 114,
         "Insufficient Verification of Data Authenticity (CWE-1411)": 182,
-        "Memory Safety (CWE-1399)": 183,
+        "Memory Safety (CWE-1399)": 185,
         "No CWE": 164,
         "Not a CWE-1400 weakness": 46,
-        "Poor Coding Practices (CWE-1412)": 99,
-        "Protection Mechanism Failure (CWE-1413)": 46,
+        "Poor Coding Practices (CWE-1412)": 105,
+        "Protection Mechanism Failure (CWE-1413)": 49,
         "Randomness (CWE-1414)": 33,
-        "Resource Control (CWE-1415)": 22,
-        "Resource Lifecycle Management (CWE-1416)": 676,
-        "Sensitive Information Exposure (CWE-1417)": 426,
-        "Violation of Secure Design Principles (CWE-1418)": 53
+        "Resource Control (CWE-1415)": 23,
+        "Resource Lifecycle Management (CWE-1416)": 683,
+        "Sensitive Information Exposure (CWE-1417)": 428,
+        "Violation of Secure Design Principles (CWE-1418)": 55
       },
       "no_cvss": 167,
       "no_cwe": 164,
@@ -631,7 +631,7 @@
         ],
         [
           "github.com/siyuan-note/siyuan/kernel",
-          155
+          156
         ],
         [
           "code.gitea.io/gitea",
@@ -655,7 +655,7 @@
         ],
         [
           "github.com/traefik/traefik/v3",
-          62
+          63
         ],
         [
           "github.com/rancher/rancher",
@@ -663,7 +663,7 @@
         ],
         [
           "github.com/traefik/traefik/v2",
-          60
+          61
         ],
         [
           "github.com/hashicorp/vault",
@@ -679,60 +679,60 @@
         ],
         [
           "github.com/filebrowser/filebrowser/v2",
-          44
+          45
         ]
       ],
       "severity": {
-        "CRITICAL": 584,
-        "HIGH": 1925,
+        "CRITICAL": 589,
+        "HIGH": 1944,
         "LOW": 388,
-        "MODERATE": 2253
+        "MODERATE": 2271
       },
-      "total": 5150,
+      "total": 5192,
       "v3_A": {
-        "H": 1536,
-        "L": 521,
-        "N": 2176
+        "H": 1546,
+        "L": 524,
+        "N": 2195
       },
       "v3_AC": {
-        "H": 788,
-        "L": 3445
+        "H": 799,
+        "L": 3466
       },
       "v3_AV": {
         "A": 105,
         "L": 374,
-        "N": 3741,
+        "N": 3773,
         "P": 13
       },
       "v3_C": {
-        "H": 1814,
-        "L": 995,
-        "N": 1424
+        "H": 1829,
+        "L": 1000,
+        "N": 1436
       },
       "v3_I": {
-        "H": 1535,
-        "L": 920,
-        "N": 1778
+        "H": 1547,
+        "L": 925,
+        "N": 1793
       },
       "v3_PR": {
         "H": 405,
-        "L": 1637,
-        "N": 2191
+        "L": 1651,
+        "N": 2209
       },
       "v3_S": {
-        "C": 1133,
-        "U": 3100
+        "C": 1146,
+        "U": 3119
       },
       "v3_UI": {
-        "N": 3390,
-        "R": 843
+        "N": 3421,
+        "R": 844
       },
       "v3_and_v4": 587,
-      "v3_only": 3646,
+      "v3_only": 3678,
       "v3_vector": [
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-          341
+          343
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -752,11 +752,11 @@
         ],
         [
           "AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
-          103
+          104
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-          99
+          100
         ],
         [
           "AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
@@ -783,73 +783,73 @@
           66
         ],
         [
-          "AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
-          59
+          "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          61
         ],
         [
-          "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-          58
+          "AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+          59
         ]
       ],
       "v4_AC": {
         "H": 125,
-        "L": 1212
+        "L": 1222
       },
       "v4_AT": {
-        "N": 1032,
-        "P": 305
+        "N": 1039,
+        "P": 308
       },
       "v4_AV": {
         "A": 19,
-        "L": 99,
-        "N": 1217,
+        "L": 103,
+        "N": 1223,
         "P": 2
       },
       "v4_PR": {
         "H": 121,
-        "L": 460,
-        "N": 756
+        "L": 462,
+        "N": 764
       },
       "v4_SA": {
         "H": 113,
         "L": 47,
-        "N": 1177
+        "N": 1187
       },
       "v4_SC": {
-        "H": 192,
-        "L": 128,
-        "N": 1017
+        "H": 194,
+        "L": 129,
+        "N": 1024
       },
       "v4_SI": {
-        "H": 173,
-        "L": 115,
-        "N": 1049
+        "H": 175,
+        "L": 116,
+        "N": 1056
       },
       "v4_UI": {
-        "A": 82,
-        "N": 1078,
+        "A": 85,
+        "N": 1085,
         "P": 177
       },
       "v4_VA": {
-        "H": 385,
-        "L": 182,
-        "N": 770
+        "H": 388,
+        "L": 184,
+        "N": 775
       },
       "v4_VC": {
-        "H": 482,
+        "H": 484,
         "L": 238,
-        "N": 617
+        "N": 625
       },
       "v4_VI": {
-        "H": 436,
-        "L": 235,
-        "N": 666
+        "H": 438,
+        "L": 236,
+        "N": 673
       },
-      "v4_only": 750,
+      "v4_only": 760,
       "v4_vector": [
         [
           "AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-          72
+          73
         ],
         [
           "AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
@@ -868,12 +868,12 @@
           33
         ],
         [
-          "AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
-          32
+          "AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+          33
         ],
         [
-          "AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
-          31
+          "AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+          32
         ],
         [
           "AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
@@ -915,7 +915,7 @@
         "2023": 499,
         "2024": 652,
         "2025": 682,
-        "2026": 2330
+        "2026": 2372
       }
     },
     "Hex": {
@@ -1378,13 +1378,13 @@
       "av_v3_else_v4": {
         "A": 61,
         "L": 417,
-        "N": 6301,
+        "N": 6311,
         "P": 6
       },
       "av_v3_v4_differ": 11,
-      "cve_alias": 7066,
-      "cvss_v3": 6282,
-      "cvss_v4": 931,
+      "cve_alias": 7076,
+      "cvss_v3": 6289,
+      "cvss_v4": 935,
       "cwe_not_in_1400": [
         [
           "CWE-613",
@@ -1394,7 +1394,7 @@
       "cwe_top": [
         [
           "CWE-79",
-          973
+          974
         ],
         [
           "CWE-502",
@@ -1414,11 +1414,11 @@
         ],
         [
           "CWE-22",
-          344
+          345
         ],
         [
           "CWE-200",
-          337
+          338
         ],
         [
           "CWE-611",
@@ -1454,7 +1454,7 @@
         ],
         [
           "CWE-89",
-          115
+          117
         ],
         [
           "CWE-284",
@@ -1506,39 +1506,39 @@
         ],
         [
           "CWE-444",
-          58
+          59
         ],
         [
           "CWE-693",
           58
         ]
       ],
-      "distinct_packages": 3312,
-      "fix_link": 3775,
+      "distinct_packages": 3315,
+      "fix_link": 3785,
       "group": {
         "Access Control (CWE-1396)": 2193,
         "Comparison (CWE-1397)": 25,
-        "Component Interaction (CWE-1398)": 63,
+        "Component Interaction (CWE-1398)": 64,
         "Concurrency (CWE-1401)": 40,
-        "Encryption (CWE-1402)": 293,
+        "Encryption (CWE-1402)": 294,
         "Exposed Resource (CWE-1403)": 151,
-        "File Handling (CWE-1404)": 387,
+        "File Handling (CWE-1404)": 388,
         "Improper Check or Handling of Exceptional Conditions (CWE-1405)": 33,
-        "Improper Input Validation (CWE-1406)": 388,
-        "Improper Neutralization (CWE-1407)": 84,
+        "Improper Input Validation (CWE-1406)": 390,
+        "Improper Neutralization (CWE-1407)": 85,
         "Incorrect Calculation (CWE-1408)": 24,
-        "Injection (CWE-1409)": 1569,
-        "Insufficient Control Flow Management (CWE-1410)": 117,
+        "Injection (CWE-1409)": 1573,
+        "Insufficient Control Flow Management (CWE-1410)": 118,
         "Insufficient Verification of Data Authenticity (CWE-1411)": 446,
         "Memory Safety (CWE-1399)": 150,
         "No CWE": 222,
         "Not a CWE-1400 weakness": 27,
         "Poor Coding Practices (CWE-1412)": 23,
         "Protection Mechanism Failure (CWE-1413)": 80,
-        "Randomness (CWE-1414)": 36,
+        "Randomness (CWE-1414)": 37,
         "Resource Control (CWE-1415)": 453,
         "Resource Lifecycle Management (CWE-1416)": 633,
-        "Sensitive Information Exposure (CWE-1417)": 507,
+        "Sensitive Information Exposure (CWE-1417)": 508,
         "Violation of Secure Design Principles (CWE-1418)": 17
       },
       "no_cvss": 474,
@@ -1586,7 +1586,7 @@
         ],
         [
           "org.apache.tomcat:tomcat-catalina",
-          44
+          45
         ],
         [
           "io.undertow:undertow-core",
@@ -1606,52 +1606,52 @@
         ]
       ],
       "severity": {
-        "CRITICAL": 962,
-        "HIGH": 2428,
+        "CRITICAL": 964,
+        "HIGH": 2432,
         "LOW": 418,
-        "MODERATE": 3451
+        "MODERATE": 3455
       },
-      "total": 7259,
+      "total": 7269,
       "v3_A": {
-        "H": 2420,
+        "H": 2421,
         "L": 384,
-        "N": 3478
+        "N": 3484
       },
       "v3_AC": {
-        "H": 917,
-        "L": 5365
+        "H": 920,
+        "L": 5369
       },
       "v3_AV": {
         "A": 55,
         "L": 386,
-        "N": 5837,
+        "N": 5844,
         "P": 4
       },
       "v3_C": {
-        "H": 3028,
-        "L": 1813,
-        "N": 1441
+        "H": 3032,
+        "L": 1815,
+        "N": 1442
       },
       "v3_I": {
-        "H": 2474,
-        "L": 1549,
-        "N": 2259
+        "H": 2477,
+        "L": 1551,
+        "N": 2261
       },
       "v3_PR": {
         "H": 269,
         "L": 2506,
-        "N": 3507
+        "N": 3514
       },
       "v3_S": {
-        "C": 1105,
-        "U": 5177
+        "C": 1107,
+        "U": 5182
       },
       "v3_UI": {
-        "N": 4730,
-        "R": 1552
+        "N": 4736,
+        "R": 1553
       },
-      "v3_and_v4": 428,
-      "v3_only": 5854,
+      "v3_and_v4": 429,
+      "v3_only": 5860,
       "v3_vector": [
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -1659,7 +1659,7 @@
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-          385
+          386
         ],
         [
           "AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
@@ -1667,7 +1667,7 @@
         ],
         [
           "AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
-          335
+          336
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
@@ -1716,59 +1716,59 @@
       ],
       "v4_AC": {
         "H": 70,
-        "L": 861
+        "L": 865
       },
       "v4_AT": {
-        "N": 730,
-        "P": 201
+        "N": 733,
+        "P": 202
       },
       "v4_AV": {
         "A": 10,
         "L": 50,
-        "N": 869,
+        "N": 873,
         "P": 2
       },
       "v4_PR": {
         "H": 83,
-        "L": 272,
-        "N": 576
+        "L": 273,
+        "N": 579
       },
       "v4_SA": {
         "H": 49,
         "L": 31,
-        "N": 851
+        "N": 855
       },
       "v4_SC": {
-        "H": 83,
+        "H": 84,
         "L": 124,
-        "N": 724
+        "N": 727
       },
       "v4_SI": {
         "H": 63,
         "L": 139,
-        "N": 729
+        "N": 733
       },
       "v4_UI": {
         "A": 109,
-        "N": 690,
+        "N": 694,
         "P": 132
       },
       "v4_VA": {
         "H": 268,
         "L": 132,
-        "N": 531
+        "N": 535
       },
       "v4_VC": {
-        "H": 322,
+        "H": 324,
         "L": 286,
-        "N": 323
+        "N": 325
       },
       "v4_VI": {
-        "H": 276,
+        "H": 278,
         "L": 230,
-        "N": 425
+        "N": 427
       },
-      "v4_only": 503,
+      "v4_only": 506,
       "v4_vector": [
         [
           "AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
@@ -1811,6 +1811,10 @@
           14
         ],
         [
+          "AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+          14
+        ],
+        [
           "AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
           14
         ],
@@ -1820,10 +1824,6 @@
         ],
         [
           "AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
-          13
-        ],
-        [
-          "AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
           13
         ],
         [
@@ -1842,7 +1842,7 @@
         "2023": 951,
         "2024": 565,
         "2025": 711,
-        "2026": 1073
+        "2026": 1083
       }
     },
     "NuGet": {
@@ -1984,7 +1984,7 @@
           9
         ]
       ],
-      "distinct_packages": 704,
+      "distinct_packages": 705,
       "fix_link": 607,
       "group": {
         "Access Control (CWE-1396)": 132,
@@ -2318,31 +2318,31 @@
       "av_v3_else_v4": {
         "A": 11,
         "L": 127,
-        "N": 5923,
+        "N": 5982,
         "P": 5
       },
       "av_v3_v4_differ": 3,
-      "cve_alias": 5834,
-      "cvss_v3": 5338,
-      "cvss_v4": 1286,
+      "cve_alias": 5892,
+      "cvss_v3": 5386,
+      "cvss_v4": 1302,
       "cwe_not_in_1400": [
         [
           "CWE-613",
-          37
+          39
         ]
       ],
       "cwe_top": [
         [
           "CWE-79",
-          2061
+          2070
         ],
         [
           "CWE-89",
-          368
+          369
         ],
         [
           "CWE-200",
-          327
+          329
         ],
         [
           "CWE-352",
@@ -2350,27 +2350,27 @@
         ],
         [
           "CWE-94",
-          250
+          251
         ],
         [
           "CWE-22",
-          238
+          239
         ],
         [
           "CWE-20",
-          234
+          235
         ],
         [
           "CWE-862",
-          209
+          212
         ],
         [
           "CWE-863",
-          204
+          207
         ],
         [
           "CWE-434",
-          191
+          193
         ],
         [
           "CWE-284",
@@ -2378,7 +2378,7 @@
         ],
         [
           "CWE-918",
-          153
+          157
         ],
         [
           "CWE-639",
@@ -2386,15 +2386,19 @@
         ],
         [
           "CWE-502",
-          127
+          129
         ],
         [
           "CWE-287",
-          123
+          124
         ],
         [
           "CWE-74",
           112
+        ],
+        [
+          "CWE-601",
+          92
         ],
         [
           "CWE-78",
@@ -2405,39 +2409,35 @@
           91
         ],
         [
-          "CWE-601",
-          91
-        ],
-        [
           "CWE-269",
           70
         ],
         [
           "CWE-400",
-          56
+          58
         ],
         [
           "CWE-611",
-          55
+          56
         ],
         [
           "CWE-770",
-          48
+          50
         ],
         [
           "CWE-1336",
-          45
+          47
         ],
         [
           "CWE-80",
           44
         ],
         [
-          "CWE-384",
-          37
+          "CWE-613",
+          39
         ],
         [
-          "CWE-613",
+          "CWE-384",
           37
         ],
         [
@@ -2449,40 +2449,40 @@
           34
         ],
         [
-          "CWE-209",
+          "CWE-116",
           32
         ]
       ],
-      "distinct_packages": 1096,
-      "fix_link": 3785,
+      "distinct_packages": 1101,
+      "fix_link": 3843,
       "group": {
-        "Access Control (CWE-1396)": 1448,
-        "Comparison (CWE-1397)": 10,
-        "Component Interaction (CWE-1398)": 28,
-        "Concurrency (CWE-1401)": 25,
+        "Access Control (CWE-1396)": 1465,
+        "Comparison (CWE-1397)": 14,
+        "Component Interaction (CWE-1398)": 32,
+        "Concurrency (CWE-1401)": 26,
         "Encryption (CWE-1402)": 84,
-        "Exposed Resource (CWE-1403)": 92,
-        "File Handling (CWE-1404)": 256,
+        "Exposed Resource (CWE-1403)": 94,
+        "File Handling (CWE-1404)": 257,
         "Improper Check or Handling of Exceptional Conditions (CWE-1405)": 10,
-        "Improper Input Validation (CWE-1406)": 251,
-        "Improper Neutralization (CWE-1407)": 49,
+        "Improper Input Validation (CWE-1406)": 253,
+        "Improper Neutralization (CWE-1407)": 53,
         "Incorrect Calculation (CWE-1408)": 6,
-        "Injection (CWE-1409)": 3006,
-        "Insufficient Control Flow Management (CWE-1410)": 40,
-        "Insufficient Verification of Data Authenticity (CWE-1411)": 354,
-        "Memory Safety (CWE-1399)": 10,
-        "No CWE": 342,
-        "Not a CWE-1400 weakness": 37,
+        "Injection (CWE-1409)": 3021,
+        "Insufficient Control Flow Management (CWE-1410)": 41,
+        "Insufficient Verification of Data Authenticity (CWE-1411)": 359,
+        "Memory Safety (CWE-1399)": 9,
+        "No CWE": 341,
+        "Not a CWE-1400 weakness": 39,
         "Poor Coding Practices (CWE-1412)": 13,
-        "Protection Mechanism Failure (CWE-1413)": 37,
+        "Protection Mechanism Failure (CWE-1413)": 42,
         "Randomness (CWE-1414)": 39,
-        "Resource Control (CWE-1415)": 169,
-        "Resource Lifecycle Management (CWE-1416)": 413,
-        "Sensitive Information Exposure (CWE-1417)": 446,
+        "Resource Control (CWE-1415)": 174,
+        "Resource Lifecycle Management (CWE-1416)": 422,
+        "Sensitive Information Exposure (CWE-1417)": 450,
         "Violation of Secure Design Principles (CWE-1418)": 15
       },
       "no_cvss": 575,
-      "no_cwe": 342,
+      "no_cwe": 341,
       "packages_top": [
         [
           "moodle/moodle",
@@ -2533,73 +2533,73 @@
           120
         ],
         [
+          "symfony/symfony",
+          116
+        ],
+        [
           "drupal/core",
           109
         ],
         [
           "librenms/librenms",
           108
-        ],
-        [
-          "phpmyadmin/phpmyadmin",
-          107
         ]
       ],
       "severity": {
-        "CRITICAL": 664,
-        "HIGH": 1920,
-        "LOW": 455,
-        "MODERATE": 3602
+        "CRITICAL": 666,
+        "HIGH": 1938,
+        "LOW": 464,
+        "MODERATE": 3632
       },
-      "total": 6641,
+      "total": 6700,
       "v3_A": {
-        "H": 1520,
-        "L": 444,
-        "N": 3374
+        "H": 1527,
+        "L": 449,
+        "N": 3410
       },
       "v3_AC": {
-        "H": 556,
-        "L": 4782
+        "H": 569,
+        "L": 4817
       },
       "v3_AV": {
         "A": 9,
         "L": 116,
-        "N": 5208,
+        "N": 5256,
         "P": 5
       },
       "v3_C": {
-        "H": 2193,
-        "L": 2226,
-        "N": 919
+        "H": 2206,
+        "L": 2247,
+        "N": 933
       },
       "v3_I": {
-        "H": 1961,
-        "L": 2251,
-        "N": 1126
+        "H": 1976,
+        "L": 2273,
+        "N": 1137
       },
       "v3_PR": {
-        "H": 772,
-        "L": 1927,
-        "N": 2639
+        "H": 778,
+        "L": 1936,
+        "N": 2672
       },
       "v3_S": {
-        "C": 1846,
-        "U": 3492
+        "C": 1856,
+        "U": 3530
       },
       "v3_UI": {
-        "N": 3168,
-        "R": 2170
+        "N": 3203,
+        "R": 2183
       },
-      "v3_and_v4": 558,
-      "v3_only": 4780,
+      "v3_and_v4": 563,
+      "v3_only": 4823,
       "v3_vector": [
         [
           "AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
-          580
+          582
         ],
         [
           "AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
-          479
+          480
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -2607,11 +2607,11 @@
         ],
         [
           "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-          278
+          279
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-          188
+          190
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
@@ -2623,11 +2623,11 @@
         ],
         [
           "AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
-          136
+          137
         ],
         [
           "AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-          131
+          133
         ],
         [
           "AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -2639,11 +2639,11 @@
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-          101
+          103
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
-          87
+          88
         ],
         [
           "AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
@@ -2651,67 +2651,67 @@
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
-          81
+          83
         ]
       ],
       "v4_AC": {
         "H": 75,
-        "L": 1211
+        "L": 1227
       },
       "v4_AT": {
-        "N": 1050,
-        "P": 236
+        "N": 1053,
+        "P": 249
       },
       "v4_AV": {
         "A": 4,
         "L": 20,
-        "N": 1262
+        "N": 1278
       },
       "v4_PR": {
-        "H": 220,
-        "L": 443,
-        "N": 623
+        "H": 221,
+        "L": 448,
+        "N": 633
       },
       "v4_SA": {
         "H": 55,
         "L": 32,
-        "N": 1199
+        "N": 1215
       },
       "v4_SC": {
         "H": 106,
-        "L": 235,
-        "N": 945
+        "L": 240,
+        "N": 956
       },
       "v4_SI": {
         "H": 91,
-        "L": 241,
-        "N": 954
+        "L": 244,
+        "N": 967
       },
       "v4_UI": {
         "A": 112,
-        "N": 896,
-        "P": 278
+        "N": 908,
+        "P": 282
       },
       "v4_VA": {
-        "H": 303,
-        "L": 120,
-        "N": 863
+        "H": 306,
+        "L": 121,
+        "N": 875
       },
       "v4_VC": {
-        "H": 481,
-        "L": 288,
-        "N": 517
+        "H": 486,
+        "L": 293,
+        "N": 523
       },
       "v4_VI": {
-        "H": 420,
-        "L": 305,
-        "N": 561
+        "H": 422,
+        "L": 312,
+        "N": 568
       },
-      "v4_only": 728,
+      "v4_only": 739,
       "v4_vector": [
         [
           "AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
-          71
+          72
         ],
         [
           "AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
@@ -2727,7 +2727,7 @@
         ],
         [
           "AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
-          37
+          38
         ],
         [
           "AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
@@ -2758,19 +2758,19 @@
           17
         ],
         [
+          "AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+          17
+        ],
+        [
           "AV:N/AC:L/AT:N/PR:H/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
           16
         ],
         [
           "AV:N/AC:L/AT:N/PR:L/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
           16
-        ],
-        [
-          "AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
-          16
         ]
       ],
-      "withdrawn": 138,
+      "withdrawn": 139,
       "year": {
         "2018": 3,
         "2019": 52,
@@ -2780,7 +2780,7 @@
         "2023": 714,
         "2024": 993,
         "2025": 578,
-        "2026": 1546
+        "2026": 1605
       }
     },
     "Pub": {
@@ -3031,14 +3031,14 @@
     "PyPI": {
       "av_v3_else_v4": {
         "A": 90,
-        "L": 1071,
-        "N": 5475,
+        "L": 1117,
+        "N": 5493,
         "P": 11
       },
-      "av_v3_v4_differ": 106,
-      "cve_alias": 6340,
-      "cvss_v3": 5862,
-      "cvss_v4": 3236,
+      "av_v3_v4_differ": 107,
+      "cve_alias": 6395,
+      "cvss_v3": 5916,
+      "cvss_v4": 3249,
       "cwe_not_in_1400": [
         [
           "CWE-613",
@@ -3048,15 +3048,15 @@
       "cwe_top": [
         [
           "CWE-22",
-          564
+          567
         ],
         [
           "CWE-79",
-          520
+          523
         ],
         [
           "CWE-400",
-          362
+          364
         ],
         [
           "CWE-20",
@@ -3068,23 +3068,23 @@
         ],
         [
           "CWE-94",
-          285
+          286
         ],
         [
           "CWE-918",
-          276
+          277
         ],
         [
           "CWE-502",
-          268
+          269
         ],
         [
           "CWE-770",
-          213
+          214
         ],
         [
           "CWE-863",
-          170
+          171
         ],
         [
           "CWE-78",
@@ -3092,11 +3092,11 @@
         ],
         [
           "CWE-862",
-          149
+          150
         ],
         [
           "CWE-787",
-          142
+          145
         ],
         [
           "CWE-287",
@@ -3108,11 +3108,11 @@
         ],
         [
           "CWE-1333",
-          120
+          122
         ],
         [
           "CWE-89",
-          115
+          116
         ],
         [
           "CWE-601",
@@ -3148,11 +3148,11 @@
         ],
         [
           "CWE-59",
-          82
+          83
         ],
         [
           "CWE-73",
-          79
+          80
         ],
         [
           "CWE-77",
@@ -3160,40 +3160,40 @@
         ],
         [
           "CWE-835",
-          74
+          75
         ],
         [
           "CWE-617",
           72
         ]
       ],
-      "distinct_packages": 1659,
-      "fix_link": 4784,
+      "distinct_packages": 1672,
+      "fix_link": 4843,
       "group": {
-        "Access Control (CWE-1396)": 1537,
-        "Comparison (CWE-1397)": 34,
+        "Access Control (CWE-1396)": 1546,
+        "Comparison (CWE-1397)": 35,
         "Component Interaction (CWE-1398)": 64,
-        "Concurrency (CWE-1401)": 80,
-        "Encryption (CWE-1402)": 156,
-        "Exposed Resource (CWE-1403)": 201,
-        "File Handling (CWE-1404)": 674,
-        "Improper Check or Handling of Exceptional Conditions (CWE-1405)": 49,
+        "Concurrency (CWE-1401)": 89,
+        "Encryption (CWE-1402)": 158,
+        "Exposed Resource (CWE-1403)": 204,
+        "File Handling (CWE-1404)": 678,
+        "Improper Check or Handling of Exceptional Conditions (CWE-1405)": 50,
         "Improper Input Validation (CWE-1406)": 354,
         "Improper Neutralization (CWE-1407)": 93,
-        "Incorrect Calculation (CWE-1408)": 138,
-        "Injection (CWE-1409)": 1323,
-        "Insufficient Control Flow Management (CWE-1410)": 264,
-        "Insufficient Verification of Data Authenticity (CWE-1411)": 215,
-        "Memory Safety (CWE-1399)": 471,
+        "Incorrect Calculation (CWE-1408)": 140,
+        "Injection (CWE-1409)": 1329,
+        "Insufficient Control Flow Management (CWE-1410)": 268,
+        "Insufficient Verification of Data Authenticity (CWE-1411)": 217,
+        "Memory Safety (CWE-1399)": 474,
         "No CWE": 232,
         "Not a CWE-1400 weakness": 40,
-        "Poor Coding Practices (CWE-1412)": 138,
-        "Protection Mechanism Failure (CWE-1413)": 106,
+        "Poor Coding Practices (CWE-1412)": 143,
+        "Protection Mechanism Failure (CWE-1413)": 111,
         "Randomness (CWE-1414)": 32,
-        "Resource Control (CWE-1415)": 306,
-        "Resource Lifecycle Management (CWE-1416)": 920,
-        "Sensitive Information Exposure (CWE-1417)": 471,
-        "Violation of Secure Design Principles (CWE-1418)": 35
+        "Resource Control (CWE-1415)": 307,
+        "Resource Lifecycle Management (CWE-1416)": 930,
+        "Sensitive Information Exposure (CWE-1417)": 473,
+        "Violation of Secure Design Principles (CWE-1418)": 36
       },
       "no_cvss": 302,
       "no_cwe": 232,
@@ -3260,56 +3260,56 @@
         ]
       ],
       "severity": {
-        "CRITICAL": 848,
-        "HIGH": 2765,
-        "LOW": 582,
-        "MODERATE": 2754
+        "CRITICAL": 850,
+        "HIGH": 2781,
+        "LOW": 613,
+        "MODERATE": 2769
       },
-      "total": 6949,
+      "total": 7013,
       "v3_A": {
-        "H": 2488,
-        "L": 830,
-        "N": 2544
+        "H": 2499,
+        "L": 852,
+        "N": 2565
       },
       "v3_AC": {
-        "H": 1060,
-        "L": 4802
+        "H": 1089,
+        "L": 4827
       },
       "v3_AV": {
         "A": 83,
-        "L": 951,
-        "N": 4818,
+        "L": 994,
+        "N": 4829,
         "P": 10
       },
       "v3_C": {
-        "H": 2711,
-        "L": 1260,
-        "N": 1891
+        "H": 2721,
+        "L": 1267,
+        "N": 1928
       },
       "v3_I": {
-        "H": 2259,
-        "L": 1265,
-        "N": 2338
+        "H": 2269,
+        "L": 1286,
+        "N": 2361
       },
       "v3_PR": {
         "H": 250,
-        "L": 1942,
-        "N": 3670
+        "L": 1981,
+        "N": 3685
       },
       "v3_S": {
-        "C": 1044,
-        "U": 4818
+        "C": 1048,
+        "U": 4868
       },
       "v3_UI": {
-        "N": 4357,
-        "R": 1505
+        "N": 4395,
+        "R": 1521
       },
-      "v3_and_v4": 2451,
-      "v3_only": 3411,
+      "v3_and_v4": 2454,
+      "v3_only": 3462,
       "v3_vector": [
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-          485
+          486
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
@@ -3329,7 +3329,7 @@
         ],
         [
           "AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-          140
+          142
         ],
         [
           "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
@@ -3349,15 +3349,15 @@
         ],
         [
           "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-          107
+          108
+        ],
+        [
+          "AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L",
+          99
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
           98
-        ],
-        [
-          "AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L",
-          95
         ],
         [
           "AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
@@ -3365,72 +3365,72 @@
         ],
         [
           "AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
-          82
+          83
         ]
       ],
       "v4_AC": {
         "H": 148,
-        "L": 3088
+        "L": 3101
       },
       "v4_AT": {
-        "N": 2567,
+        "N": 2580,
         "P": 669
       },
       "v4_AV": {
         "A": 33,
-        "L": 528,
-        "N": 2672,
+        "L": 532,
+        "N": 2681,
         "P": 3
       },
       "v4_PR": {
         "H": 115,
-        "L": 1009,
-        "N": 2112
+        "L": 1011,
+        "N": 2123
       },
       "v4_SA": {
         "H": 103,
         "L": 62,
-        "N": 3071
+        "N": 3084
       },
       "v4_SC": {
         "H": 187,
         "L": 328,
-        "N": 2721
+        "N": 2734
       },
       "v4_SI": {
         "H": 153,
         "L": 340,
-        "N": 2743
+        "N": 2756
       },
       "v4_UI": {
-        "A": 187,
-        "N": 2402,
-        "P": 647
+        "A": 194,
+        "N": 2407,
+        "P": 648
       },
       "v4_VA": {
-        "H": 1236,
-        "L": 529,
-        "N": 1471
+        "H": 1240,
+        "L": 530,
+        "N": 1479
       },
       "v4_VC": {
-        "H": 1274,
-        "L": 458,
-        "N": 1504
+        "H": 1284,
+        "L": 460,
+        "N": 1505
       },
       "v4_VI": {
-        "H": 1150,
-        "L": 496,
-        "N": 1590
+        "H": 1158,
+        "L": 497,
+        "N": 1594
       },
-      "v4_only": 785,
+      "v4_only": 795,
       "v4_vector": [
         [
           "AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-          266
+          267
         ],
         [
           "AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-          233
+          234
         ],
         [
           "AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
@@ -3438,7 +3438,7 @@
         ],
         [
           "AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
-          131
+          132
         ],
         [
           "AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
@@ -3485,7 +3485,7 @@
           41
         ]
       ],
-      "withdrawn": 261,
+      "withdrawn": 265,
       "year": {
         "2018": 113,
         "2019": 112,
@@ -3495,18 +3495,18 @@
         "2023": 527,
         "2024": 692,
         "2025": 742,
-        "2026": 2746
+        "2026": 2810
       }
     },
     "RubyGems": {
       "av_v3_else_v4": {
         "A": 1,
         "L": 77,
-        "N": 866
+        "N": 891
       },
       "av_v3_v4_differ": 3,
-      "cve_alias": 1103,
-      "cvss_v3": 832,
+      "cve_alias": 1128,
+      "cvss_v3": 857,
       "cvss_v4": 189,
       "cwe_not_in_1400": [
         [
@@ -3521,7 +3521,7 @@
         ],
         [
           "CWE-400",
-          82
+          84
         ],
         [
           "CWE-200",
@@ -3529,11 +3529,11 @@
         ],
         [
           "CWE-20",
-          57
+          59
         ],
         [
           "CWE-22",
-          55
+          56
         ],
         [
           "CWE-94",
@@ -3541,11 +3541,11 @@
         ],
         [
           "CWE-1333",
-          39
+          43
         ],
         [
           "CWE-770",
-          36
+          39
         ],
         [
           "CWE-352",
@@ -3553,7 +3553,7 @@
         ],
         [
           "CWE-74",
-          28
+          29
         ],
         [
           "CWE-78",
@@ -3589,6 +3589,10 @@
         ],
         [
           "CWE-918",
+          16
+        ],
+        [
+          "CWE-436",
           15
         ],
         [
@@ -3604,7 +3608,7 @@
           11
         ],
         [
-          "CWE-436",
+          "CWE-59",
           11
         ],
         [
@@ -3616,51 +3620,47 @@
           11
         ],
         [
+          "CWE-93",
+          11
+        ],
+        [
           "CWE-190",
           10
         ],
         [
-          "CWE-59",
+          "CWE-787",
           10
         ],
         [
           "CWE-184",
           9
-        ],
-        [
-          "CWE-787",
-          9
-        ],
-        [
-          "CWE-863",
-          9
         ]
       ],
-      "distinct_packages": 442,
-      "fix_link": 787,
+      "distinct_packages": 443,
+      "fix_link": 813,
       "group": {
-        "Access Control (CWE-1396)": 159,
+        "Access Control (CWE-1396)": 160,
         "Comparison (CWE-1397)": 5,
-        "Component Interaction (CWE-1398)": 27,
+        "Component Interaction (CWE-1398)": 31,
         "Concurrency (CWE-1401)": 14,
         "Encryption (CWE-1402)": 22,
         "Exposed Resource (CWE-1403)": 18,
-        "File Handling (CWE-1404)": 69,
+        "File Handling (CWE-1404)": 70,
         "Improper Check or Handling of Exceptional Conditions (CWE-1405)": 8,
-        "Improper Input Validation (CWE-1406)": 61,
-        "Improper Neutralization (CWE-1407)": 20,
+        "Improper Input Validation (CWE-1406)": 63,
+        "Improper Neutralization (CWE-1407)": 21,
         "Incorrect Calculation (CWE-1408)": 12,
-        "Injection (CWE-1409)": 378,
-        "Insufficient Control Flow Management (CWE-1410)": 25,
+        "Injection (CWE-1409)": 381,
+        "Insufficient Control Flow Management (CWE-1410)": 26,
         "Insufficient Verification of Data Authenticity (CWE-1411)": 44,
-        "Memory Safety (CWE-1399)": 69,
+        "Memory Safety (CWE-1399)": 70,
         "No CWE": 98,
         "Not a CWE-1400 weakness": 7,
-        "Poor Coding Practices (CWE-1412)": 12,
+        "Poor Coding Practices (CWE-1412)": 14,
         "Protection Mechanism Failure (CWE-1413)": 14,
         "Randomness (CWE-1414)": 7,
-        "Resource Control (CWE-1415)": 31,
-        "Resource Lifecycle Management (CWE-1416)": 174,
+        "Resource Control (CWE-1415)": 32,
+        "Resource Lifecycle Management (CWE-1416)": 187,
         "Sensitive Information Exposure (CWE-1417)": 79,
         "Violation of Secure Design Principles (CWE-1418)": 6
       },
@@ -3677,7 +3677,7 @@
         ],
         [
           "rack",
-          55
+          60
         ],
         [
           "activerecord",
@@ -3690,6 +3690,10 @@
         [
           "puppet",
           23
+        ],
+        [
+          "addressable",
+          22
         ],
         [
           "activesupport",
@@ -3722,70 +3726,66 @@
         [
           "passenger",
           14
-        ],
-        [
-          "puma",
-          14
         ]
       ],
       "severity": {
-        "CRITICAL": 136,
-        "HIGH": 398,
-        "LOW": 106,
-        "MODERATE": 575
+        "CRITICAL": 137,
+        "HIGH": 403,
+        "LOW": 115,
+        "MODERATE": 585
       },
-      "total": 1215,
+      "total": 1240,
       "v3_A": {
-        "H": 317,
-        "L": 66,
-        "N": 449
+        "H": 328,
+        "L": 69,
+        "N": 460
       },
       "v3_AC": {
-        "H": 150,
-        "L": 682
+        "H": 167,
+        "L": 690
       },
       "v3_AV": {
         "A": 1,
         "L": 64,
-        "N": 767
+        "N": 792
       },
       "v3_C": {
         "H": 356,
-        "L": 216,
-        "N": 260
+        "L": 221,
+        "N": 280
       },
       "v3_I": {
-        "H": 311,
-        "L": 243,
-        "N": 278
+        "H": 312,
+        "L": 253,
+        "N": 292
       },
       "v3_PR": {
         "H": 35,
         "L": 182,
-        "N": 615
+        "N": 640
       },
       "v3_S": {
         "C": 210,
-        "U": 622
+        "U": 647
       },
       "v3_UI": {
-        "N": 567,
-        "R": 265
+        "N": 590,
+        "R": 267
       },
       "v3_and_v4": 77,
-      "v3_only": 755,
+      "v3_only": 780,
       "v3_vector": [
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
           91
         ],
         [
-          "AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+          "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
           86
         ],
         [
-          "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-          81
+          "AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+          86
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
@@ -3796,11 +3796,11 @@
           33
         ],
         [
-          "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
-          19
+          "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+          20
         ],
         [
-          "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+          "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
           19
         ],
         [
@@ -3812,6 +3812,10 @@
           17
         ],
         [
+          "AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          16
+        ],
+        [
           "AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
           16
         ],
@@ -3821,14 +3825,10 @@
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-          13
+          14
         ],
         [
           "AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-          12
-        ],
-        [
-          "AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
           12
         ],
         [
@@ -3963,18 +3963,18 @@
         "2023": 91,
         "2024": 103,
         "2025": 67,
-        "2026": 246
+        "2026": 271
       }
     },
     "SwiftURL": {
       "av_v3_else_v4": {
         "A": 1,
         "L": 8,
-        "N": 50
+        "N": 53
       },
       "av_v3_v4_differ": 1,
-      "cve_alias": 56,
-      "cvss_v3": 49,
+      "cve_alias": 59,
+      "cvss_v3": 51,
       "cvss_v4": 14,
       "cwe_not_in_1400": [],
       "cwe_top": [
@@ -3992,6 +3992,10 @@
         ],
         [
           "CWE-122",
+          3
+        ],
+        [
+          "CWE-125",
           3
         ],
         [
@@ -4027,15 +4031,15 @@
           2
         ],
         [
-          "CWE-125",
-          2
-        ],
-        [
           "CWE-130",
           2
         ],
         [
           "CWE-241",
+          2
+        ],
+        [
+          "CWE-345",
           2
         ],
         [
@@ -4091,18 +4095,14 @@
           1
         ],
         [
-          "CWE-306",
-          1
-        ],
-        [
-          "CWE-327",
+          "CWE-287",
           1
         ]
       ],
       "distinct_packages": 33,
-      "fix_link": 45,
+      "fix_link": 49,
       "group": {
-        "Access Control (CWE-1396)": 3,
+        "Access Control (CWE-1396)": 4,
         "Component Interaction (CWE-1398)": 3,
         "Encryption (CWE-1402)": 1,
         "Exposed Resource (CWE-1403)": 1,
@@ -4112,12 +4112,12 @@
         "Incorrect Calculation (CWE-1408)": 6,
         "Injection (CWE-1409)": 10,
         "Insufficient Control Flow Management (CWE-1410)": 5,
-        "Insufficient Verification of Data Authenticity (CWE-1411)": 1,
+        "Insufficient Verification of Data Authenticity (CWE-1411)": 3,
         "Memory Safety (CWE-1399)": 10,
         "No CWE": 3,
         "Randomness (CWE-1414)": 1,
         "Resource Control (CWE-1415)": 2,
-        "Resource Lifecycle Management (CWE-1416)": 9,
+        "Resource Lifecycle Management (CWE-1416)": 10,
         "Sensitive Information Exposure (CWE-1417)": 1
       },
       "no_cvss": 5,
@@ -4125,7 +4125,7 @@
       "packages_top": [
         [
           "github.com/apple/swift-nio-http2",
-          10
+          11
         ],
         [
           "github.com/vapor/vapor",
@@ -4148,6 +4148,10 @@
           3
         ],
         [
+          "github.com/vapor/jwt-kit",
+          3
+        ],
+        [
           "github.com/vapor/leaf-kit",
           3
         ],
@@ -4158,10 +4162,6 @@
         [
           "github.com/apple/swift-nio-extras",
           2
-        ],
-        [
-          "CocoaMQTT",
-          1
         ],
         [
           "github.com/apple/containerization",
@@ -4176,64 +4176,64 @@
           1
         ],
         [
-          "github.com/apple/swift-nio-ssl",
+          "github.com/apple/swift-crypto",
           1
         ],
         [
-          "github.com/awslabs/aws-sdk-swift",
+          "github.com/apple/swift-nio-ssl",
           1
         ]
       ],
       "severity": {
         "CRITICAL": 8,
-        "HIGH": 27,
+        "HIGH": 29,
         "LOW": 5,
-        "MODERATE": 24
+        "MODERATE": 25
       },
-      "total": 64,
+      "total": 67,
       "v3_A": {
-        "H": 28,
+        "H": 29,
         "L": 6,
-        "N": 15
+        "N": 16
       },
       "v3_AC": {
         "H": 7,
-        "L": 42
+        "L": 44
       },
       "v3_AV": {
         "A": 1,
         "L": 6,
-        "N": 42
+        "N": 44
       },
       "v3_C": {
-        "H": 17,
+        "H": 18,
         "L": 5,
-        "N": 27
+        "N": 28
       },
       "v3_I": {
-        "H": 17,
-        "L": 5,
-        "N": 27
+        "H": 19,
+        "L": 4,
+        "N": 28
       },
       "v3_PR": {
-        "H": 2,
+        "H": 3,
         "L": 4,
-        "N": 43
+        "N": 44
       },
       "v3_S": {
         "C": 6,
-        "U": 43
+        "U": 45
       },
       "v3_UI": {
-        "N": 39,
-        "R": 10
+        "N": 40,
+        "R": 11
       },
-      "v3_and_v4": 4,
-      "v3_only": 45,
+      "v3_and_v4": 3,
+      "v3_only": 48,
       "v3_vector": [
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-          15
+          16
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -4249,10 +4249,6 @@
         ],
         [
           "AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
-          2
-        ],
-        [
-          "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
           2
         ],
         [
@@ -4285,6 +4281,10 @@
         ],
         [
           "AV:N/AC:H/PR:N/UI:R/S:C/C:N/I:H/A:N",
+          1
+        ],
+        [
+          "AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:N",
           1
         ],
         [
@@ -4337,7 +4337,7 @@
         "L": 3,
         "N": 7
       },
-      "v4_only": 10,
+      "v4_only": 11,
       "v4_vector": [
         [
           "AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
@@ -4398,19 +4398,19 @@
         "2023": 28,
         "2024": 4,
         "2025": 9,
-        "2026": 19
+        "2026": 22
       }
     },
     "crates.io": {
       "av_v3_else_v4": {
         "A": 9,
         "L": 301,
-        "N": 1088,
+        "N": 1092,
         "P": 5
       },
       "av_v3_v4_differ": 11,
-      "cve_alias": 1054,
-      "cvss_v3": 1108,
+      "cve_alias": 1057,
+      "cvss_v3": 1112,
       "cvss_v4": 430,
       "cwe_not_in_1400": [
         [
@@ -4437,7 +4437,7 @@
         ],
         [
           "CWE-400",
-          62
+          63
         ],
         [
           "CWE-787",
@@ -4465,7 +4465,7 @@
         ],
         [
           "CWE-248",
-          40
+          41
         ],
         [
           "CWE-190",
@@ -4540,8 +4540,8 @@
           16
         ]
       ],
-      "distinct_packages": 1279,
-      "fix_link": 917,
+      "distinct_packages": 1281,
+      "fix_link": 923,
       "group": {
         "Access Control (CWE-1396)": 172,
         "Comparison (CWE-1397)": 9,
@@ -4550,21 +4550,21 @@
         "Encryption (CWE-1402)": 63,
         "Exposed Resource (CWE-1403)": 23,
         "File Handling (CWE-1404)": 88,
-        "Improper Check or Handling of Exceptional Conditions (CWE-1405)": 38,
+        "Improper Check or Handling of Exceptional Conditions (CWE-1405)": 39,
         "Improper Input Validation (CWE-1406)": 81,
         "Improper Neutralization (CWE-1407)": 30,
         "Incorrect Calculation (CWE-1408)": 65,
         "Injection (CWE-1409)": 78,
-        "Insufficient Control Flow Management (CWE-1410)": 106,
+        "Insufficient Control Flow Management (CWE-1410)": 107,
         "Insufficient Verification of Data Authenticity (CWE-1411)": 34,
         "Memory Safety (CWE-1399)": 326,
         "No CWE": 201,
         "Not a CWE-1400 weakness": 1,
         "Poor Coding Practices (CWE-1412)": 60,
         "Protection Mechanism Failure (CWE-1413)": 11,
-        "Randomness (CWE-1414)": 11,
+        "Randomness (CWE-1414)": 12,
         "Resource Control (CWE-1415)": 15,
-        "Resource Lifecycle Management (CWE-1416)": 258,
+        "Resource Lifecycle Management (CWE-1416)": 259,
         "Sensitive Information Exposure (CWE-1417)": 62,
         "Violation of Secure Design Principles (CWE-1418)": 10
       },
@@ -4634,55 +4634,55 @@
       ],
       "severity": {
         "CRITICAL": 218,
-        "HIGH": 585,
+        "HIGH": 587,
         "LOW": 203,
-        "MODERATE": 637
+        "MODERATE": 639
       },
-      "total": 1643,
+      "total": 1647,
       "v3_A": {
-        "H": 600,
-        "L": 161,
-        "N": 347
+        "H": 602,
+        "L": 162,
+        "N": 348
       },
       "v3_AC": {
-        "H": 285,
-        "L": 823
+        "H": 286,
+        "L": 826
       },
       "v3_AV": {
         "A": 9,
         "L": 266,
-        "N": 829,
+        "N": 833,
         "P": 4
       },
       "v3_C": {
         "H": 415,
-        "L": 145,
-        "N": 548
+        "L": 146,
+        "N": 551
       },
       "v3_I": {
-        "H": 416,
+        "H": 417,
         "L": 152,
-        "N": 540
+        "N": 543
       },
       "v3_PR": {
         "H": 48,
         "L": 285,
-        "N": 775
+        "N": 779
       },
       "v3_S": {
         "C": 116,
-        "U": 992
+        "U": 996
       },
       "v3_UI": {
-        "N": 970,
+        "N": 974,
         "R": 138
       },
       "v3_and_v4": 135,
-      "v3_only": 973,
+      "v3_only": 977,
       "v3_vector": [
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-          191
+          193
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -4698,7 +4698,7 @@
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-          33
+          34
         ],
         [
           "AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
@@ -4858,27 +4858,27 @@
           5
         ]
       ],
-      "withdrawn": 102,
+      "withdrawn": 103,
       "year": {
         "2021": 331,
         "2022": 235,
         "2023": 130,
         "2024": 182,
         "2025": 196,
-        "2026": 569
+        "2026": 573
       }
     },
     "npm": {
       "av_v3_else_v4": {
         "A": 59,
-        "L": 546,
-        "N": 6827,
+        "L": 555,
+        "N": 6904,
         "P": 2
       },
       "av_v3_v4_differ": 49,
-      "cve_alias": 6470,
-      "cvss_v3": 6047,
-      "cvss_v4": 2497,
+      "cve_alias": 6554,
+      "cvss_v3": 6098,
+      "cvss_v4": 2532,
       "cwe_not_in_1400": [
         [
           "CWE-613",
@@ -4888,19 +4888,19 @@
       "cwe_top": [
         [
           "CWE-79",
-          971
+          981
         ],
         [
           "CWE-22",
-          588
+          597
         ],
         [
           "CWE-1321",
-          575
+          579
         ],
         [
           "CWE-400",
-          446
+          456
         ],
         [
           "CWE-506",
@@ -4908,7 +4908,7 @@
         ],
         [
           "CWE-78",
-          349
+          354
         ],
         [
           "CWE-863",
@@ -4920,15 +4920,15 @@
         ],
         [
           "CWE-918",
-          312
+          314
         ],
         [
           "CWE-200",
-          306
+          309
         ],
         [
           "CWE-20",
-          270
+          274
         ],
         [
           "CWE-77",
@@ -4936,15 +4936,15 @@
         ],
         [
           "CWE-1333",
-          215
-        ],
-        [
-          "CWE-862",
-          165
+          219
         ],
         [
           "CWE-770",
-          160
+          170
+        ],
+        [
+          "CWE-862",
+          167
         ],
         [
           "CWE-311",
@@ -4972,19 +4972,23 @@
         ],
         [
           "CWE-601",
-          105
+          106
         ],
         [
           "CWE-693",
-          98
+          99
         ],
         [
           "CWE-915",
-          97
+          98
         ],
         [
           "CWE-306",
-          88
+          89
+        ],
+        [
+          "CWE-248",
+          84
         ],
         [
           "CWE-269",
@@ -4992,47 +4996,43 @@
         ],
         [
           "CWE-352",
-          78
+          79
         ],
         [
-          "CWE-248",
-          77
-        ],
-        [
-          "CWE-347",
-          76
+          "CWE-59",
+          79
         ],
         [
           "CWE-116",
-          74
+          77
         ]
       ],
-      "distinct_packages": 3802,
-      "fix_link": 4867,
+      "distinct_packages": 3815,
+      "fix_link": 4949,
       "group": {
-        "Access Control (CWE-1396)": 1649,
+        "Access Control (CWE-1396)": 1656,
         "Comparison (CWE-1397)": 65,
-        "Component Interaction (CWE-1398)": 83,
-        "Concurrency (CWE-1401)": 98,
-        "Encryption (CWE-1402)": 289,
+        "Component Interaction (CWE-1398)": 87,
+        "Concurrency (CWE-1401)": 100,
+        "Encryption (CWE-1402)": 291,
         "Exposed Resource (CWE-1403)": 228,
-        "File Handling (CWE-1404)": 669,
-        "Improper Check or Handling of Exceptional Conditions (CWE-1405)": 69,
-        "Improper Input Validation (CWE-1406)": 308,
-        "Improper Neutralization (CWE-1407)": 132,
-        "Incorrect Calculation (CWE-1408)": 25,
-        "Injection (CWE-1409)": 2107,
-        "Insufficient Control Flow Management (CWE-1410)": 226,
-        "Insufficient Verification of Data Authenticity (CWE-1411)": 263,
-        "Memory Safety (CWE-1399)": 94,
+        "File Handling (CWE-1404)": 679,
+        "Improper Check or Handling of Exceptional Conditions (CWE-1405)": 71,
+        "Improper Input Validation (CWE-1406)": 313,
+        "Improper Neutralization (CWE-1407)": 136,
+        "Incorrect Calculation (CWE-1408)": 26,
+        "Injection (CWE-1409)": 2126,
+        "Insufficient Control Flow Management (CWE-1410)": 234,
+        "Insufficient Verification of Data Authenticity (CWE-1411)": 267,
+        "Memory Safety (CWE-1399)": 97,
         "No CWE": 231,
         "Not a CWE-1400 weakness": 39,
         "Poor Coding Practices (CWE-1412)": 450,
-        "Protection Mechanism Failure (CWE-1413)": 189,
+        "Protection Mechanism Failure (CWE-1413)": 191,
         "Randomness (CWE-1414)": 30,
-        "Resource Control (CWE-1415)": 663,
-        "Resource Lifecycle Management (CWE-1416)": 1091,
-        "Sensitive Information Exposure (CWE-1417)": 451,
+        "Resource Control (CWE-1415)": 667,
+        "Resource Lifecycle Management (CWE-1416)": 1114,
+        "Sensitive Information Exposure (CWE-1417)": 456,
         "Violation of Secure Design Principles (CWE-1418)": 42
       },
       "no_cvss": 750,
@@ -5095,57 +5095,57 @@
           44
         ],
         [
-          "node-forge",
-          36
+          "tar",
+          42
         ]
       ],
       "severity": {
-        "CRITICAL": 1481,
-        "HIGH": 3222,
-        "LOW": 541,
-        "MODERATE": 2940
+        "CRITICAL": 1483,
+        "HIGH": 3279,
+        "LOW": 545,
+        "MODERATE": 2963
       },
-      "total": 8184,
+      "total": 8270,
       "v3_A": {
-        "H": 2443,
-        "L": 768,
-        "N": 2836
+        "H": 2467,
+        "L": 771,
+        "N": 2860
       },
       "v3_AC": {
-        "H": 1148,
-        "L": 4899
+        "H": 1160,
+        "L": 4938
       },
       "v3_AV": {
         "A": 45,
-        "L": 437,
-        "N": 5564,
+        "L": 445,
+        "N": 5607,
         "P": 1
       },
       "v3_C": {
-        "H": 3061,
-        "L": 1462,
-        "N": 1524
+        "H": 3075,
+        "L": 1476,
+        "N": 1547
       },
       "v3_I": {
-        "H": 2580,
-        "L": 1508,
-        "N": 1959
+        "H": 2593,
+        "L": 1524,
+        "N": 1981
       },
       "v3_PR": {
         "H": 223,
-        "L": 1366,
-        "N": 4458
+        "L": 1373,
+        "N": 4502
       },
       "v3_S": {
-        "C": 1328,
-        "U": 4719
+        "C": 1338,
+        "U": 4760
       },
       "v3_UI": {
-        "N": 4617,
-        "R": 1430
+        "N": 4655,
+        "R": 1443
       },
       "v3_and_v4": 1110,
-      "v3_only": 4937,
+      "v3_only": 4988,
       "v3_vector": [
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -5153,23 +5153,23 @@
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-          522
+          534
         ],
         [
           "AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
-          354
+          358
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-          336
+          337
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-          144
+          145
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-          123
+          124
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
@@ -5177,19 +5177,19 @@
         ],
         [
           "AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-          120
+          121
         ],
         [
           "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-          119
+          120
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
-          102
+          103
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
-          81
+          82
         ],
         [
           "AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
@@ -5205,68 +5205,68 @@
         ],
         [
           "AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-          66
+          68
         ]
       ],
       "v4_AC": {
-        "H": 291,
-        "L": 2206
+        "H": 295,
+        "L": 2237
       },
       "v4_AT": {
-        "N": 1649,
-        "P": 848
+        "N": 1677,
+        "P": 855
       },
       "v4_AV": {
         "A": 24,
-        "L": 261,
-        "N": 2211,
+        "L": 262,
+        "N": 2245,
         "P": 1
       },
       "v4_PR": {
         "H": 88,
-        "L": 801,
-        "N": 1608
+        "L": 802,
+        "N": 1642
       },
       "v4_SA": {
         "H": 148,
         "L": 88,
-        "N": 2261
+        "N": 2296
       },
       "v4_SC": {
-        "H": 303,
-        "L": 294,
-        "N": 1900
+        "H": 304,
+        "L": 296,
+        "N": 1932
       },
       "v4_SI": {
         "H": 239,
-        "L": 312,
-        "N": 1946
+        "L": 314,
+        "N": 1979
       },
       "v4_UI": {
-        "A": 170,
-        "N": 1953,
-        "P": 374
+        "A": 172,
+        "N": 1963,
+        "P": 397
       },
       "v4_VA": {
-        "H": 685,
-        "L": 350,
-        "N": 1462
+        "H": 699,
+        "L": 364,
+        "N": 1469
       },
       "v4_VC": {
-        "H": 937,
-        "L": 537,
-        "N": 1023
+        "H": 940,
+        "L": 550,
+        "N": 1042
       },
       "v4_VI": {
-        "H": 922,
-        "L": 607,
-        "N": 968
+        "H": 939,
+        "L": 610,
+        "N": 983
       },
-      "v4_only": 1387,
+      "v4_only": 1422,
       "v4_vector": [
         [
           "AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-          117
+          120
         ],
         [
           "AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
@@ -5293,15 +5293,15 @@
           40
         ],
         [
+          "AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          35
+        ],
+        [
           "AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
           35
         ],
         [
           "AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-          34
-        ],
-        [
-          "AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
           34
         ],
         [
@@ -5318,14 +5318,14 @@
         ],
         [
           "AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
-          27
+          28
         ],
         [
           "AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
           25
         ]
       ],
-      "withdrawn": 415,
+      "withdrawn": 417,
       "year": {
         "2017": 50,
         "2018": 305,
@@ -5336,11 +5336,11 @@
         "2023": 400,
         "2024": 435,
         "2025": 631,
-        "2026": 3800
+        "2026": 3886
       }
     }
   },
-  "snapshot": "0b8aacbdd9d3b9b15b54257389a20f4607933033",
-  "snapshot_date": "2026-11-30",
-  "unique_advisories": 38048
+  "snapshot": "335b6d2647d7cc83f874afe07a0ada77e75490a9",
+  "snapshot_date": "2026-12-07",
+  "unique_advisories": 38337
 }
