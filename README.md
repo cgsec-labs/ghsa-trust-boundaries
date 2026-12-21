@@ -23,23 +23,23 @@ The labeled sample covers accepted GitHub-reviewed advisories only. Withdrawn ad
 <!-- overview:start -->
 ## Overview across all ecosystems
 
-Advisory snapshot `f10bb2fb2753c6d58880631e59790a6c1a652c08` (2026-12-14), CWE 5.0 (2026-10-28). Refreshed weekly by a GitHub Action.
+Advisory snapshot `2144b162035343a767ecda2b92493ee84282da43` (2026-12-21), CWE 5.1 (2026-12-16). Refreshed weekly by a GitHub Action.
 
-38610 unique GitHub-reviewed advisories. One advisory can cover more than one ecosystem, so the rows add up to more than that. Each breakdown page covers MITRE CWE-1400 categories, top CWEs, CVSS v3 and v4 metrics, the most common full vectors, severity, years and the packages with the most advisories.
+38660 unique GitHub-reviewed advisories. One advisory can cover more than one ecosystem, so the rows add up to more than that. Each breakdown page covers MITRE CWE-1400 categories, top CWEs, CVSS v3 and v4 metrics, the most common full vectors, severity, years and the packages with the most advisories.
 
 | Ecosystem | Advisories | Largest CWE-1400 category | Details |
 |---|---|---|---|
-| npm | 8355 | Injection (CWE-1409) | [breakdown](docs/ecosystems/npm.md) |
-| Maven | 7313 | Access Control (CWE-1396) | [breakdown](docs/ecosystems/maven.md) |
-| PyPI | 7056 | Access Control (CWE-1396) | [breakdown](docs/ecosystems/pypi.md) |
-| Packagist | 6708 | Injection (CWE-1409) | [breakdown](docs/ecosystems/packagist.md) |
-| Go | 5225 | Access Control (CWE-1396) | [breakdown](docs/ecosystems/go.md) |
-| crates.io | 1653 | Memory Safety (CWE-1399) | [breakdown](docs/ecosystems/crates-io.md) |
+| npm | 8369 | Injection (CWE-1409) | [breakdown](docs/ecosystems/npm.md) |
+| Maven | 7324 | Access Control (CWE-1396) | [breakdown](docs/ecosystems/maven.md) |
+| PyPI | 7070 | Access Control (CWE-1396) | [breakdown](docs/ecosystems/pypi.md) |
+| Packagist | 6715 | Injection (CWE-1409) | [breakdown](docs/ecosystems/packagist.md) |
+| Go | 5229 | Access Control (CWE-1396) | [breakdown](docs/ecosystems/go.md) |
+| crates.io | 1654 | Memory Safety (CWE-1399) | [breakdown](docs/ecosystems/crates-io.md) |
 | NuGet | 1292 | Memory Safety (CWE-1399) | [breakdown](docs/ecosystems/nuget.md) |
 | RubyGems | 1241 | Injection (CWE-1409) | [breakdown](docs/ecosystems/rubygems.md) |
-| Hex | 122 | Resource Lifecycle Management (CWE-1416) | [breakdown](docs/ecosystems/hex.md) |
+| Hex | 125 | Resource Lifecycle Management (CWE-1416) | [breakdown](docs/ecosystems/hex.md) |
 | SwiftURL | 68 | Injection (CWE-1409) | [breakdown](docs/ecosystems/swifturl.md) |
-| GitHub Actions | 65 | Injection (CWE-1409) | [breakdown](docs/ecosystems/github-actions.md) |
+| GitHub Actions | 66 | Injection (CWE-1409) | [breakdown](docs/ecosystems/github-actions.md) |
 | Pub | 14 | Encryption (CWE-1402) | [breakdown](docs/ecosystems/pub.md) |
 
 The full comparison table is in [docs/overview.md](docs/overview.md). Weekly history is in [results/history.csv](results/history.csv).

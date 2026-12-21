@@ -326,7 +326,6 @@ CWE-370,Missing Check for Certificate Revocation after Initial Check,Draft,CWE-1
 CWE-372,Incomplete Internal State Distinction,Draft,CWE-1416,Resource Lifecycle Management
 CWE-374,Passing Mutable Objects to an Untrusted Method,Draft,CWE-1403,Exposed Resource
 CWE-375,Returning a Mutable Object to an Untrusted Caller,Draft,CWE-1403,Exposed Resource
-CWE-377,DEPRECATED: Insecure Temporary File,Deprecated,CWE-1403,Exposed Resource
 CWE-378,Creation of Temporary File With Insecure Permissions,Draft,CWE-1403,Exposed Resource
 CWE-379,Creation of Temporary File in Directory with Insecure Permissions,Incomplete,CWE-1403,Exposed Resource
 CWE-382,J2EE Bad Practices: Use of System.exit(),Draft,CWE-1410,Insufficient Control Flow Management
@@ -335,7 +334,6 @@ CWE-384,Session Fixation,Incomplete,CWE-1396,Access Control
 CWE-385,Covert Timing Channel,Incomplete,CWE-1415,Resource Control
 CWE-386,Symbolic Name not Mapping to Correct Object,Draft,CWE-1416,Resource Lifecycle Management
 CWE-390,Detection of Error Condition Without Action,Draft,CWE-1405,Improper Check or Handling of Exceptional Conditions
-CWE-391,DEPRECATED: Unchecked Error Condition,Deprecated,CWE-1405,Improper Check or Handling of Exceptional Conditions
 CWE-392,Missing Report of Error Condition,Draft,CWE-1412,Poor Coding Practices
 CWE-393,Return of Wrong Status Code,Draft,CWE-1412,Poor Coding Practices
 CWE-394,Unexpected Status Code or Return Value,Draft,CWE-1405,Improper Check or Handling of Exceptional Conditions
@@ -957,3 +955,4 @@ CWE-1473,Improper Expiration of Cached Data,Incomplete,CWE-1416,Resource Lifecyc
 CWE-1474,Non-Equivalent Data Transformation,Incomplete,CWE-1407,Improper Neutralization
 CWE-1475,Incomplete Data/State Propagation,Incomplete,CWE-1416,Resource Lifecycle Management
 CWE-1476,Improper Request Propagation before Data Reception in Write Transactions in a Bus Architecture,Incomplete,CWE-1410,Insufficient Control Flow Management
+CWE-1478,Persistence of Data with Incorrect Type,Incomplete,CWE-1416,Resource Lifecycle Management

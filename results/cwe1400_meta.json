@@ -1,7 +1,7 @@
 {
-  "cwe_version": "5.0",
-  "cwe_date": "2026-10-28",
-  "weaknesses": 958,
-  "zip_sha256": "1993fbd9c85e6155d431ee9945ca2d998d9b0bc4b9b4383ea47e42057ed7b5ec",
+  "cwe_version": "5.1",
+  "cwe_date": "2026-12-16",
+  "weaknesses": 957,
+  "zip_sha256": "207880d5172ccc0c37cd3c516596a7dd33ec7ae19fdb6885cf775913ce52cc37",
   "zip_url": "https://cwe.mitre.org/data/xml/views/1400.xml.zip"
 }
