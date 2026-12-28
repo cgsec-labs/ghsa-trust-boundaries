@@ -23,19 +23,19 @@ The labeled sample covers accepted GitHub-reviewed advisories only. Withdrawn ad
 <!-- overview:start -->
 ## Overview across all ecosystems
 
-Advisory snapshot `2144b162035343a767ecda2b92493ee84282da43` (2026-12-21), CWE 5.1 (2026-12-16). Refreshed weekly by a GitHub Action.
+Advisory snapshot `762e20b56416af1312449b107b38fd1136c8c184` (2026-12-28), CWE 5.1 (2026-12-16). Refreshed weekly by a GitHub Action.
 
-38660 unique GitHub-reviewed advisories. One advisory can cover more than one ecosystem, so the rows add up to more than that. Each breakdown page covers MITRE CWE-1400 categories, top CWEs, CVSS v3 and v4 metrics, the most common full vectors, severity, years and the packages with the most advisories.
+38877 unique GitHub-reviewed advisories. One advisory can cover more than one ecosystem, so the rows add up to more than that. Each breakdown page covers MITRE CWE-1400 categories, top CWEs, CVSS v3 and v4 metrics, the most common full vectors, severity, years and the packages with the most advisories.
 
 | Ecosystem | Advisories | Largest CWE-1400 category | Details |
 |---|---|---|---|
-| npm | 8369 | Injection (CWE-1409) | [breakdown](docs/ecosystems/npm.md) |
-| Maven | 7324 | Access Control (CWE-1396) | [breakdown](docs/ecosystems/maven.md) |
-| PyPI | 7070 | Access Control (CWE-1396) | [breakdown](docs/ecosystems/pypi.md) |
-| Packagist | 6715 | Injection (CWE-1409) | [breakdown](docs/ecosystems/packagist.md) |
-| Go | 5229 | Access Control (CWE-1396) | [breakdown](docs/ecosystems/go.md) |
-| crates.io | 1654 | Memory Safety (CWE-1399) | [breakdown](docs/ecosystems/crates-io.md) |
-| NuGet | 1292 | Memory Safety (CWE-1399) | [breakdown](docs/ecosystems/nuget.md) |
+| npm | 8449 | Injection (CWE-1409) | [breakdown](docs/ecosystems/npm.md) |
+| Maven | 7386 | Access Control (CWE-1396) | [breakdown](docs/ecosystems/maven.md) |
+| PyPI | 7114 | Access Control (CWE-1396) | [breakdown](docs/ecosystems/pypi.md) |
+| Packagist | 6723 | Injection (CWE-1409) | [breakdown](docs/ecosystems/packagist.md) |
+| Go | 5245 | Access Control (CWE-1396) | [breakdown](docs/ecosystems/go.md) |
+| crates.io | 1656 | Memory Safety (CWE-1399) | [breakdown](docs/ecosystems/crates-io.md) |
+| NuGet | 1302 | Memory Safety (CWE-1399) | [breakdown](docs/ecosystems/nuget.md) |
 | RubyGems | 1241 | Injection (CWE-1409) | [breakdown](docs/ecosystems/rubygems.md) |
 | Hex | 125 | Resource Lifecycle Management (CWE-1416) | [breakdown](docs/ecosystems/hex.md) |
 | SwiftURL | 68 | Injection (CWE-1409) | [breakdown](docs/ecosystems/swifturl.md) |
